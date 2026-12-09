@@ -1,20 +1,20 @@
 {
-  "name": "python_bidi",
-  "package": "python-bidi",
-  "version": "1.0.0",
-  "title": "مكتبة python_bidi — مكتبة bidi للغة APL للغة APL",
-  "description": "مكتبة bidi للغة APL. كلمات عربية للغة APL تلف حزمة bidi.",
-  "entry": "python_bidi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-bidi"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_bidi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_bidi"
+ "name": "python_bidi",
+ "package": "python-bidi",
+ "version": "1.0.0",
+ "title": "مكتبة python_bidi للغة APL",
+ "description": "مكتبة bidi للغة APL. كلمات عربية للغة APL تلف حزمة bidi.",
+ "entry": "python_bidi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-bidi"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_bidi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_bidi"
 }
